@@ -1,1 +1,4 @@
-Welcome to the Machine-Learning-Case-Studies_Coursera wiki!
+### Machine Learning - A Use Case Study Approach
+
+This is a MOOC (Massive Online Open Course) on Coursera. It is offered by the University of Washington, Seattle. This course is the first course offered in the Machine Learning Specialization.
+
