@@ -5,5 +5,4 @@ This is a MOOC (Massive Online Open Course) on Coursera. It is offered by the Un
 ## Syllabus
 
 1. Regression - Prediction House Prices
-
-The first module in this course is about the supervised learning algorithm which is Linear Regression.
+    The first module in this course is about the supervised learning algorithm which is Linear Regression.
