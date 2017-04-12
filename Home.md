@@ -4,9 +4,9 @@ This is a MOOC (Massive Online Open Course) on Coursera. It is offered by the Un
 
 ## Syllabus
 
-1. Regression - Prediction House Prices
+1. Regression - Predicting House Prices
 
-    The first module in this course is about the supervised learning algorithm which is Linear Regression.
+    The first module in this course is about the supervised learning technique that is Linear Regression algorithm.
     
-    The algorithm is explained using the use case approach of prediction house prices on the basis of various features of 
+    The algorithm is explained using the case study of predicting house prices on the basis of various features of 
     the house such as sqft area, no. of rooms, no. of bathrooms, etc.
